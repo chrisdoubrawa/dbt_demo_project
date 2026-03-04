@@ -1,0 +1,14 @@
+
+# dbt generated folders
+target/
+dbt_packages/
+logs/
+
+# Python virtual environment
+venv/
+.env/
+
+#Mac / Windows / Linux system files
+.DS_Store
+Thumbs.db
+
